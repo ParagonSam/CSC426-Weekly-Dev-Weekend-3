@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>IRO - Issues Reporting Outlet</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>IRO</h1>
+<h3>Issues Reporting Outlet</h3>
+
+<form>
+
+<label>Full Name</label>
+<input type="text" placeholder="Enter your name">
+
+<label>You are:</label>
+<select>
+<option>Student</option>
+<option>Indigene</option>
+<option>Both</option>
+</select>
+
+<label>Issue Category</label>
+<select>
+<option>Security</option>
+<option>Electricity</option>
+<option>Water</option>
+<option>Road</option>
+<option>School Related</option>
+<option>Environmental</option>
+<option>Others</option>
+</select>
+
+<label>Location</label>
+<input type="text" placeholder="Enter location">
+
+<label>Description</label>
+<textarea rows="5" placeholder="Describe the issue"></textarea>
+
+<input type="submit" value="Submit Report">
+
+</form>
+
+</div>
+
+</body>
+</html>
